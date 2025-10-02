@@ -1,1 +1,7 @@
 Mis primeras notas
+
+IDEAS DE DESARROLLO:
+- Crear una aplicación móvil
+- Planificar una base de datos
+- Documentar app
+

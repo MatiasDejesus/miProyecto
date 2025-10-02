@@ -1,1 +1,5 @@
 Mis primeras notas
+
+NOTAS DEL EQUIPO:
+- Reunión semanal los lunes
+- Revisar código cada 15 días
